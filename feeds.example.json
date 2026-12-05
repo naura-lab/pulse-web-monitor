@@ -1,0 +1,27 @@
+{
+  "concurrency": 4,
+  "timeout_seconds": 15.0,
+  "sources": [
+    {
+      "name": "github_status_components",
+      "url": "https://www.githubstatus.com/api/v2/components.json",
+      "format": "json",
+      "items_path": "components",
+      "id_field": "id",
+      "title_field": "name",
+      "summary_field": "status",
+      "url_field": "url",
+      "published_field": "updated_at"
+    },
+    {
+      "name": "python_insider_rss",
+      "url": "https://blog.python.org/feeds/posts/default?alt=rss",
+      "format": "rss"
+    },
+    {
+      "name": "hn_frontpage_rss",
+      "url": "https://hnrss.org/frontpage",
+      "format": "rss"
+    }
+  ]
+}
